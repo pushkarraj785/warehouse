@@ -1,0 +1,11 @@
+# Use either gymnasium (preferred) or gym (backward compatibility)
+# Install one of these:
+# gymnasium>=0.29.0  (recommended)
+# OR
+# gym>=0.26.0  (if gymnasium fails)
+numpy>=1.24.0
+matplotlib>=3.7.0
+torch>=2.0.0
+seaborn>=0.12.0
+pandas>=2.0.0
+pillow>=9.5.0
